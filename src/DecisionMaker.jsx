@@ -52,7 +52,7 @@ function ProConBar({ pros, cons, delay = 0 }) {
       setConW(Math.round((cons / total) * 100));
     }, 120 + delay);
     return () => clearTimeout(t);
-  }, [pros, cons, delay]);
+  }, [pros, cons, total, delay]);
   return (
     <div style={{ display: "flex", gap: 4, height: 20, flex: 1 }}>
       {pros > 0 && (

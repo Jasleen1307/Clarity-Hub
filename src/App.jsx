@@ -1,4 +1,3 @@
-import React from 'react'
 import DecisionMaker from './DecisionMaker'
 
 const App = () => {
